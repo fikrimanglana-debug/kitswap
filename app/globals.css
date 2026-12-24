@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme { --color-kit:#2878F0; --color-navy:#10151F; --color-panel:#202B3B; --color-muted:#9AA6B8; }
+html { scroll-behavior:smooth; }
+body { background:var(--color-navy); color:#fff; }
+@layer components {
+  .btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-xl px-5 font-bold transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-white disabled:cursor-not-allowed disabled:opacity-40; }
+  .primary { @apply bg-kit; }
+  .ghost { @apply bg-panel ring-1 ring-white/10; }
+}
